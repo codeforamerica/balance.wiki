@@ -12,7 +12,9 @@ For now we'll stick with GDocs for keeping track of message translations: https:
 
 # Outreach materials
 - Make your own business card: https://docs.google.com/a/codeforamerica.org/presentation/d/1Mfii3HMUGk4NIDtMhZr89nvLkdgu6ayeSGfm4vbx468/edit#slide=id.p
-- Make your own tear-off flyers: https://www.dropbox.com/sh/2pdbmqhq2trqgbi/AACxXjx6JGwJa1t0ddpjthOga?dl=0
+- Make your own tear-off flyers: 
+  - English: https://www.dropbox.com/s/v3ixge86qypyunp/English-poster.docx?dl=0
+  - Spanish: https://www.dropbox.com/s/b20kvahsi086fyn/Spanish-poster.docx?dl=0
 
 Business cards look like this:
 
