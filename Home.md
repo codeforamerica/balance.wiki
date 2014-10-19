@@ -6,6 +6,9 @@ Texas  | 210-960-9120 | 210-625-5815 | -
 Missouri  | 314-254-9046 |314-309-3551 | -
 Alaska  | 907-312-1148 | 907-312-1905 | -
 Oklahoma  | 918-913-4069 | - | 918-323-4970
+Virginia | 804-793-9819 | - | -
+North Carolina | 980-272-4936 | - | -
+
 
 # Message text
 For now we'll stick with GDocs for keeping track of message translations: https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1LohFjcmTvC2-NwMBsKePPwJ3uOtm_rNtDStWUFtq9Xg/edit#gid=0
