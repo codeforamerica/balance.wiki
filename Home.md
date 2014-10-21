@@ -21,5 +21,7 @@ North Carolina | 980-272-4936 | - | -
 
 ![staging](https://cloud.githubusercontent.com/assets/2533112/3985742/941fb9ae-2894-11e4-8a1d-561f4da91083.png)
 
-[One sided, standard card](https://www.dropbox.com/s/8dmytke7q9l427m/Health-MarketingCards-PUBLIC.ai?dl=0)
-![regular](https://www.dropbox.com/s/9q01ormqr6ny9cj/HealthCards_back.jpg?dl=0)
+[One sided, standard card](https://github.com/codeforamerica/health-marketing/blob/master/Health-MarketingCards-PUBLIC.ai)
+![](https://github.com/codeforamerica/health-marketing/blob/master/balance-card-PUBLIC.jpg)
+
+^^ Don't worry about how this green being rendered here. It looks good in a normal image viewer and illustrator.
