@@ -9,6 +9,7 @@ Alaska  | 907-312-1148 | 907-312-1905 | -
 Oklahoma  | 918-913-4069 | 405-308-4030 | 918-323-4970
 Virginia | 804-793-9819 | - | -
 North Carolina | 980-272-4936 | - | (980) 949-0593
+Arkansas | 800-997-9999 | - | -
 
 # Translations
 - **[Translate Balance into more languages](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1LohFjcmTvC2-NwMBsKePPwJ3uOtm_rNtDStWUFtq9Xg/edit#gid=0)**
